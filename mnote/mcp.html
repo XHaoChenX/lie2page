@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" />
+  <title>日序 · MCP 示例</title>
+  <link rel="stylesheet" href="original.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <body>
+    <svg class="stage" viewBox="0 0 680 481" xmlns="http://www.w3.org/2000/svg">
+      <foreignObject width="680" height="481">
+        <div class="relative h-full w-full">
+          <!-- 习惯打卡 -->
+          <div
+            class="overflow-hidden rounded-xl bg-[#fbfaf7] shadow-[0_16px_40px_rgba(60,40,10,0.16)] ring-1 ring-black/10 absolute top-1 left-0 h-[470px] w-[390px]"
+          >
+            <div
+              class="flex h-8 items-center gap-2 bg-[#171917] px-3 text-white"
+            >
+              <span
+                class="flex size-4 items-center justify-center rounded-[4px] text-[9px] font-semibold"
+                style="background-color: var(--accent)"
+              >
+                序
+              </span>
+              <span class="text-[11px]">日序</span>
+              <span class="ml-auto flex items-center gap-2 text-white/70">
+                <span class="h-px w-2.5 bg-current"></span>
+                <span class="size-2 rounded-[1px] border border-current"></span>
+                <span class="relative size-2.5">
+                  <span
+                    class="absolute top-1/2 left-0 h-px w-full -translate-y-1/2 rotate-45 bg-current"
+                  ></span>
+                  <span
+                    class="absolute top-1/2 left-0 h-px w-full -translate-y-1/2 -rotate-45 bg-current"
+                  ></span>
+                </span>
+              </span>
+            </div>
+            <div class="flex h-[calc(100%-32px)]">
+              <div
+                class="flex shrink-0 flex-col border-r border-black/5 bg-[#f6f4ef] px-2 py-2.5 w-[108px]"
+              >
+                <div
+                  class="mb-2 flex items-center gap-1.5 px-1.5 text-[12px] font-semibold"
+                >
+                  <span
+                    class="flex size-4 items-center justify-center rounded-[4px] text-[9px] text-white"
+                    style="background-color: var(--accent)"
+                  >
+                    序
+                  </span>
+                  日序
+                </div>
+                <div
+                  class="mt-1 flex items-center gap-1.5 rounded-md px-1.5 py-1.5 text-[11px] text-neutral-600"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-calendar size-3.5 shrink-0"
+                    aria-hidden="true"
+                  >
+                    <path d="M8 2v3"></path>
+                    <path d="M16 2v3"></path>
+                    <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                    <path d="M3 9h18"></path>
+                  </svg>
+                  <span class="truncate">今日记录</span>
+                </div>
+                <div
+                  class="mt-1 flex items-center gap-1.5 rounded-md px-1.5 py-1.5 text-[11px] text-white"
+                  style="background-color: var(--accent)"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-circle-check lucide-check-circle-2 size-3.5 shrink-0"
+                    aria-hidden="true"
+                  >
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="m16 9-5.5 5.5L8 12"></path>
+                  </svg>
+                  <span class="truncate">习惯打卡</span>
+                </div>
+                <div
+                  class="mt-1 flex items-center gap-1.5 rounded-md px-1.5 py-1.5 text-[11px] text-neutral-600"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-book-open size-3.5 shrink-0"
+                    aria-hidden="true"
+                  >
+                    <path d="M12 5v16"></path>
+                    <path
+                      d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z"
+                    ></path>
+                  </svg>
+                  <span class="truncate">日记</span>
+                </div>
+              </div>
+              <div class="min-w-0 flex-1 px-3 py-2.5">
+                <div class="flex items-start justify-between gap-2">
+                  <div>
+                    <h3 class="text-[15px] font-semibold">习惯打卡</h3>
+                    <p class="mt-0.5 text-[10px] text-neutral-400">
+                      2026年12月4日星期五
+                    </p>
+                  </div>
+                  <span
+                    class="mt-0.5 flex shrink-0 items-center gap-0.5 rounded-md border px-1.5 py-1 text-[10px]"
+                    style="border-color: var(--accent); color: var(--accent)"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="lucide lucide-plus size-3"
+                      aria-hidden="true"
+                    >
+                      <path d="M5 12h14"></path>
+                      <path d="M12 5v14"></path>
+                    </svg>
+                    新增习惯
+                  </span>
+                </div>
+                <p class="mt-2.5 text-[11px] text-neutral-400">今天</p>
+                <div
+                  class="mt-1 flex items-center justify-between rounded-lg bg-white px-2.5 py-2 ring-1 ring-black/5"
+                >
+                  <p class="text-[12px] font-medium">锻炼50分钟</p>
+                  <span class="flex items-center gap-1.5">
+                    <span
+                      class="rounded-md border px-2 py-0.5 text-[11px] whitespace-nowrap"
+                      style="border-color: var(--accent); color: var(--accent)"
+                    >
+                      打卡
+                    </span>
+                    <span class="text-neutral-300">···</span>
+                  </span>
+                </div>
+                <p class="mt-3 text-[12px] font-medium">本周记录</p>
+                <div
+                  class="mt-1.5 items-center text-center text-[8px] text-neutral-400 grid grid-cols-[72px_repeat(7,1fr)]"
+                >
+                  <span class="text-left">习惯</span>
+                  <span>
+                    周一
+                    <br />
+                    11/30
+                  </span>
+                  <span>
+                    周二
+                    <br />
+                    12/1
+                  </span>
+                  <span>
+                    周三
+                    <br />
+                    12/2
+                  </span>
+                  <span>
+                    周四
+                    <br />
+                    12/3
+                  </span>
+                  <span>
+                    周五
+                    <br />
+                    12/4
+                  </span>
+                  <span>
+                    周六
+                    <br />
+                    12/5
+                  </span>
+                  <span>
+                    周日
+                    <br />
+                    12/6
+                  </span>
+                  <span
+                    class="truncate pt-1 text-left text-[10px] text-neutral-700"
+                  >
+                    锻炼50分钟
+                  </span>
+                  <span class="flex justify-center pt-1">
+                    <span
+                      class="size-2 rounded-full"
+                      style="background-color: var(--accent)"
+                    ></span>
+                  </span>
+                  <span class="flex justify-center pt-1">
+                    <span
+                      class="size-2 rounded-full"
+                      style="background-color: var(--accent)"
+                    ></span>
+                  </span>
+                  <span class="flex justify-center pt-1">
+                    <span
+                      class="size-2 rounded-full"
+                      style="background-color: var(--accent)"
+                    ></span>
+                  </span>
+                  <span class="flex justify-center pt-1">
+                    <span
+                      class="size-2 rounded-full"
+                      style="background-color: var(--accent)"
+                    ></span>
+                  </span>
+                  <span class="flex justify-center pt-1">
+                    <span
+                      class="size-2 rounded-full"
+                      style="
+                        background-color: transparent;
+                        box-shadow: rgb(212, 212, 212) 0px 0px 0px 1px inset;
+                      "
+                    ></span>
+                  </span>
+                  <span class="flex justify-center pt-1">
+                    <span
+                      class="size-2 rounded-full"
+                      style="
+                        background-color: transparent;
+                        box-shadow: rgb(212, 212, 212) 0px 0px 0px 1px inset;
+                      "
+                    ></span>
+                  </span>
+                  <span class="flex justify-center pt-1">
+                    <span
+                      class="size-2 rounded-full"
+                      style="
+                        background-color: transparent;
+                        box-shadow: rgb(212, 212, 212) 0px 0px 0px 1px inset;
+                      "
+                    ></span>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- AI 对话 -->
+          <div
+            class="absolute top-3 flex h-[456px] flex-col overflow-hidden rounded-xl bg-[#121212] text-white shadow-[0_18px_44px_rgba(0,0,0,0.28)] ring-1 ring-white/10 left-[116px] w-[304px]"
+          >
+            <div
+              class="flex h-8 shrink-0 items-center bg-[#1b1b1b] px-3 text-[11px] text-white/80"
+            >
+              <span class="truncate">Today's mnote tasks</span>
+              <span class="ml-auto flex items-center gap-2 text-white/70">
+                <span class="h-px w-2.5 bg-current"></span>
+                <span class="size-2 rounded-[1px] border border-current"></span>
+                <span class="relative size-2.5">
+                  <span
+                    class="absolute top-1/2 left-0 h-px w-full -translate-y-1/2 rotate-45 bg-current"
+                  ></span>
+                  <span
+                    class="absolute top-1/2 left-0 h-px w-full -translate-y-1/2 -rotate-45 bg-current"
+                  ></span>
+                </span>
+              </span>
+            </div>
+            <div
+              class="flex min-h-0 flex-1 flex-col gap-3 overflow-hidden px-3 py-3"
+            >
+              <p
+                class="ml-auto max-w-[94%] rounded-2xl bg-[#2a2a2a] px-2.5 py-1.5 text-[11px] leading-5 text-white/90"
+              >
+                查询 mnote 我今日还有什么事情需要做？
+              </p>
+              <div class="text-[11px] leading-5 text-white/80">
+                <p>今天（2026-12-05）在 mnote 里还剩 1 件未完成：</p>
+                <p class="mt-1 font-semibold text-white">· 下去打羽毛球</p>
+                <p class="mt-2 text-white/65">
+                  今天已打的习惯是晨练。今天还没有日记。
+                </p>
+              </div>
+              <p
+                class="ml-auto max-w-[94%] rounded-2xl bg-[#2a2a2a] px-2.5 py-1.5 text-[11px] leading-5 text-white/90"
+              >
+                今天打卡了什么？
+              </p>
+              <div class="text-[11px] leading-5 text-white/80">
+                <p>今天（2026-12-05）打卡了 1 项：</p>
+                <p class="mt-1 font-semibold text-white">· 晨练</p>
+              </div>
+            </div>
+            <div class="shrink-0 px-3 pb-3">
+              <div
+                class="flex h-8 items-center rounded-full bg-[#1c1c1c] px-3 text-[10px] text-white/35 ring-1 ring-white/10"
+              >
+                发送后续消息
+              </div>
+            </div>
+          </div>
+          <!-- MCP 服务设置 -->
+          <div
+            class="absolute top-5 right-2 w-[236px] rounded-[18px] bg-[#fffcf8] px-3.5 pt-3.5 pb-3 text-[#1c1c1c] shadow-[0_18px_44px_rgba(70,48,24,0.16)] ring-1 ring-black/5"
+          >
+            <div class="flex items-center justify-between">
+              <h3 class="text-[15px] font-semibold">设置</h3>
+              <span
+                class="flex size-5 items-center justify-center rounded-full bg-[#f4efe8] text-neutral-400"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-x size-3"
+                  aria-hidden="true"
+                >
+                  <path d="M18 6 6 18"></path>
+                  <path d="m6 6 12 12"></path>
+                </svg>
+              </span>
+            </div>
+            <div
+              class="mt-3 flex items-center justify-between gap-2 rounded-xl bg-[#f6f4ef] px-2.5 py-2"
+            >
+              <span class="flex min-w-0 items-center gap-1.5 text-[11px]">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-globe size-3.5 shrink-0 text-neutral-500"
+                  aria-hidden="true"
+                >
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path
+                    d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"
+                  ></path>
+                  <path d="M2 12h20"></path>
+                </svg>
+                <span class="truncate">界面语言</span>
+              </span>
+              <span
+                class="shrink-0 rounded-lg bg-white px-2 py-1 text-[11px] ring-1 ring-black/5"
+              >
+                简体中文
+              </span>
+            </div>
+            <div
+              class="mt-2.5 rounded-xl bg-white px-2.5 py-2.5 ring-1 ring-black/5"
+            >
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[12px] font-semibold">MCP 服务</span>
+                <span
+                  class="flex size-4 shrink-0 items-center justify-center rounded-[4px] text-white"
+                  style="background-color: var(--accent)"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-check size-3"
+                    aria-hidden="true"
+                  >
+                    <path d="M20 6 9 17l-5-5"></path>
+                  </svg>
+                </span>
+              </div>
+              <p class="mt-1 text-[10px] text-neutral-400">运行中 · 仅限本机</p>
+              <div
+                class="mt-2 flex items-center justify-between gap-2 text-[11px]"
+              >
+                <span class="text-neutral-500">端口</span>
+                <span class="flex items-center gap-1.5">
+                  <span
+                    class="rounded-md bg-[#f6f4ef] px-2 py-0.5 text-neutral-800"
+                  >
+                    9099
+                  </span>
+                  <span style="color: var(--accent)">应用</span>
+                </span>
+              </div>
+              <div class="mt-2">
+                <div
+                  class="flex items-center justify-between gap-2 text-[10px]"
+                >
+                  <span class="text-neutral-500">连接地址</span>
+                  <span
+                    class="flex shrink-0 items-center gap-0.5"
+                    style="color: var(--accent)"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="lucide lucide-copy size-3"
+                      aria-hidden="true"
+                    >
+                      <rect
+                        width="14"
+                        height="14"
+                        x="8"
+                        y="8"
+                        rx="2"
+                        ry="2"
+                      ></rect>
+                      <path
+                        d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"
+                      ></path>
+                    </svg>
+                    复制地址
+                  </span>
+                </div>
+                <p
+                  class="mt-1 rounded-md bg-[#f6f4ef] px-1.5 py-1 text-[10px] text-neutral-700"
+                >
+                  http://127.0.0.1:9099/mcp
+                </p>
+              </div>
+            </div>
+            <p class="mt-3 text-[12px] font-semibold">关于日序</p>
+            <div class="mt-2 flex items-center gap-2">
+              <span
+                class="flex size-8 shrink-0 items-center justify-center rounded-lg text-[11px] font-semibold text-white"
+                style="background-color: var(--accent)"
+              >
+                序
+              </span>
+              <span class="min-w-0">
+                <span class="block truncate text-[12px] font-medium">日序</span>
+                <span class="block truncate text-[10px] text-neutral-400">
+                  作者 XHaoChenX
+                </span>
+              </span>
+              <span class="ml-auto shrink-0 text-[10px] text-neutral-400">
+                版本 0.0.1
+              </span>
+            </div>
+            <p
+              class="mt-2.5 border-t border-black/5 pt-2 text-[11px]"
+              style="color: var(--accent)"
+            >
+              了解更多 / 联系作者
+            </p>
+          </div>
+        </div>
+      </foreignObject>
+    </svg>
+  </body>
+</html>
